@@ -1,9 +1,8 @@
 # Café Sales Data Analysis Project
 
 ## 1. Project Overview
-
-इस प्रोजेक्ट का उद्देश्य Café के Sales Data का विश्लेषण करना है। Python और Pandas
-की मदद से डेटा को load, inspect और clean किया गया है। इसके बाद revenue,
+ Python and  Pandas
+by help we have  load, inspect और clean किया गया है। इसके बाद revenue,
 orders, popular items, category-wise sales, city-wise sales, monthly
 sales, payment methods और customer ratings का analysis किया गया है। अंत में
 चार visualizations और business findings/suggestions तैयार किए गए हैं।
